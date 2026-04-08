@@ -1,0 +1,16 @@
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\BackendSpringApplication.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\config\CorsConfig.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\config\SeedDataConfig.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\controller\ApiController.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\model\Attendance.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\model\ChatMessage.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\model\QrCode.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\model\Student.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\model\StudentMark.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\model\Teacher.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\repository\AttendanceRepository.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\repository\ChatMessageRepository.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\repository\QrCodeRepository.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\repository\StudentMarkRepository.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\repository\StudentRepository.java
+C:\Project FSAD\EduERP-frontend-main\backend-spring\src\main\java\com\eduerp\backend\repository\TeacherRepository.java
